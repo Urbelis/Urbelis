@@ -12,4 +12,4 @@ I split my time between Vilnius and Zürich. I also race bikes.
 
 Visit [http://www.urbelis.lt](http://www.urbelis.lt) for more
 
-[About me](https://www.urbelis.lt/about) · [QLTY PULSE panel](https://www.qlty-pulse.com/) · [LinkedIn](https://www.linkedin.com/in/urbelis/)
+[About me](https://www.urbelis.lt/about) · [LinkedIn](https://www.linkedin.com/in/urbelis/)
