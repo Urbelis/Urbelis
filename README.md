@@ -4,7 +4,7 @@ I’m Šarūnas. I lead engineering teams, build stuff, and try to run smol busi
 
 I split my time between Vilnius and Zürich. I also race bikes.
 
-## Cooking
+## Recent cooking
 
 - [Prune Tests](https://github.com/Urbelis/prune-tests) · Reduce your test run time by removing useless or redundant tests.
 - [nestabdo.lt](https://nestabdo.lt/#feed) · Lithuanian builder leaderboard
